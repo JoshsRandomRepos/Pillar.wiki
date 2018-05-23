@@ -1,1 +1,1 @@
-Welcome to the Pillar wiki!
+Welcome to the governance wiki!
